@@ -1,8 +1,10 @@
 # BURGUR — The Ultimate Burger Club
 
-A one-page website for a burger restaurant, built with plain HTML, CSS and JavaScript. No framework and no build step.
+**Status:** Completed — a finished front-end piece, not under active development.
 
 ## Overview
+
+A one-page website for a burger restaurant, built with plain HTML, CSS and JavaScript. No framework and no build step.
 
 The page presents the restaurant end to end: the menu, the story behind the kitchen, what customers say, a photo gallery and a contact block, with a small cart that keeps a count as items are added.
 
